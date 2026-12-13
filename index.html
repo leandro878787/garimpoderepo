@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Repositórios úteis garimpados pela Garimpo de Repo. Encontre seu próximo projeto favorito.">
+  <title>Garimpo de Repo — projetos que valem a descoberta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#11120f;--panel:#1a1b17;--panel2:#20211c;--ink:#f4f0e8;--muted:#aaa99d;--line:#34352e;--orange:#ee7547;--lime:#d7ed77;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);min-height:100vh}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:700 16px var(--display);letter-spacing:-.04em}.brand-mark{width:34px;height:34px;border:1px solid var(--orange);border-radius:50%;display:grid;place-items:center;color:var(--orange);font-size:17px}.brand em{font-style:normal;color:var(--orange)}.top-link{font:12px var(--mono);color:var(--muted);display:flex;gap:8px;align-items:center}.top-link:hover{color:var(--ink)}.hero{padding:76px 0 54px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}.eyebrow,.section-label{font:11px var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--orange)}h1{font:600 clamp(48px,7.2vw,88px)/.98 var(--display);letter-spacing:-.075em;margin:20px 0 24px;max-width:720px}.hero h1 span{color:var(--orange)}.intro{font-size:16px;line-height:1.7;color:var(--muted);max-width:470px;margin:0}.hero-side{justify-self:end;width:min(100%,340px);padding:25px 26px 23px;border:1px solid var(--line);background:linear-gradient(145deg,#20211c,#171814);position:relative}.hero-side:before{content:'✳';position:absolute;right:22px;top:15px;font-size:24px;color:var(--lime)}.hero-side small{font:10px var(--mono);color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.hero-side strong{display:block;font:500 25px/1.2 var(--display);letter-spacing:-.04em;margin:26px 0 9px}.hero-side p{font-size:13px;line-height:1.6;color:var(--muted);margin:0}.tools{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:21px 0;display:flex;gap:16px;align-items:center;justify-content:space-between}.search{flex:0 1 300px;display:flex;align-items:center;gap:10px;background:#1a1b17;border:1px solid var(--line);padding:0 13px;height:43px;color:var(--muted)}.search input{width:100%;background:transparent;border:0;outline:0;color:var(--ink);font:13px var(--sans)}.search input::placeholder{color:#77786f}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);font:11px var(--mono);padding:9px 12px;cursor:pointer;transition:.2s}.filter:hover,.filter.active{border-color:var(--orange);color:var(--ink);background:#2a201b}.listing{padding:40px 0 90px}.list-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:18px}.list-head h2{font:600 22px var(--display);letter-spacing:-.04em;margin:0}.count{font:11px var(--mono);color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--panel);border:1px solid var(--line);min-height:252px;padding:21px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:#696147}.card-top{display:flex;justify-content:space-between;align-items:center}.badge{font:10px var(--mono);color:var(--lime);background:#282d1b;padding:6px 8px}.arrow{font-size:20px;color:var(--muted);transition:.2s}.card:hover .arrow{color:var(--orange);transform:translate(2px,-2px)}.repo{font:11px var(--mono);color:var(--orange);margin:22px 0 7px}.card h3{font:600 20px/1.2 var(--display);letter-spacing:-.04em;margin:0 0 10px}.card p{font-size:13px;line-height:1.55;color:var(--muted);margin:0}.card-bottom{margin-top:auto;padding-top:21px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:10px var(--mono)}.language{display:flex;align-items:center;gap:7px}.dot{width:7px;height:7px;background:var(--orange);border-radius:50%}.empty{grid-column:1/-1;text-align:center;padding:48px 15px;color:var(--muted);border:1px dashed var(--line);font:13px var(--mono)}.empty[hidden]{display:none}footer{border-top:1px solid var(--line);padding:25px 0 35px;color:var(--muted);font:11px var(--mono);display:flex;justify-content:space-between;gap:20px}footer a{color:var(--orange)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding:58px 0 38px}.hero-side{justify-self:start}.grid{grid-template-columns:repeat(2,1fr)}.tools{align-items:flex-start;flex-direction:column}.search{flex:auto;width:100%}}
+    @media(max-width:540px){.wrap{width:min(100% - 32px,1160px)}.topbar{height:66px}.hero{padding-top:48px}h1{font-size:52px}.grid{grid-template-columns:1fr}.card{min-height:225px}.filters{gap:6px}.filter{padding:8px 10px}footer{flex-direction:column}.hero-side{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="Garimpo de Repo, início"><span class="brand-mark">⌕</span><span>garimpo<em> de repo</em></span></a>
+    <a class="top-link" href="https://www.instagram.com/garimpoderepo/" target="_blank" rel="noreferrer">INSTAGRAM <span>↗</span></a>
+  </header>
+  <main id="inicio" class="wrap">
+    <section class="hero">
+      <div><div class="eyebrow">✳ achados da internet, organizados</div><h1>Um bom repo<br>muda <span>tudo.</span></h1><p class="intro">Projetos, ferramentas e ideias open source que merecem sair do feed e entrar nos seus favoritos.</p></div>
+      <aside class="hero-side"><small>o que você encontra por aqui</small><strong>Menos rolagem.<br>Mais descoberta.</strong><p>Uma seleção de repositórios para aprender, criar e se inspirar — direto ao ponto.</p></aside>
+    </section>
+    <section class="tools" aria-label="Buscar e filtrar repositórios">
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar um repositório..." aria-label="Buscar repositórios"></label>
+      <div class="filters" id="filters"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Desenvolvimento">Desenvolvimento</button><button class="filter" data-filter="Ferramentas">Ferramentas</button><button class="filter" data-filter="Aprendizado">Aprendizado</button></div>
+    </section>
+    <section class="listing" id="repositorios">
+      <div class="list-head"><h2>Garimpos recentes</h2><span class="count" id="count"></span></div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>GARIMPO DE REPO © 2026</span><span>achou algo bom? <a href="https://www.instagram.com/garimpoderepo/" target="_blank" rel="noreferrer">acompanhe no Instagram ↗</a></span></footer>
+  <script>
+    // Troque os exemplos abaixo pelos repositórios que você divulga no Instagram.
+    const repositorios = [
+      {nome:'ZapFlow OS',autor:'matheusmongarde/zapflow',categoria:'Desenvolvimento',linguagem:'TypeScript',descricao:'Transforma o WhatsApp em um CRM open source com atendimento, funil Kanban, Pix, agenda e agentes de IA.',url:'https://github.com/matheusmongarde/zapflow'},
+      {nome:'LocalSend',autor:'localsend/localsend',categoria:'Ferramentas',linguagem:'Flutter',descricao:'Envie arquivos entre dispositivos próximos pela rede local, sem nuvem. Gratuito, open source e multiplataforma.',url:'https://github.com/localsend/localsend'},
+      {nome:'Upscayl',autor:'upscayl/upscayl',categoria:'Ferramentas',linguagem:'TypeScript',descricao:'Aumente a resolução e melhore imagens com IA em um app gratuito e open source para Windows, macOS e Linux.',url:'https://github.com/upscayl/upscayl'},
+      {nome:'VPhone Windows',autor:'atomsprout/vphone-windows',categoria:'Ferramentas',linguagem:'Rust / C++',descricao:'Emulador de iPhone virtual em uma janela nativa do Windows. Projeto experimental; é preciso preparar a imagem do sistema.',url:'https://github.com/atomsprout/vphone-windows'},
+      {nome:'NectarLink',autor:'thtbee/nectarlink',categoria:'Ferramentas',linguagem:'Rust',descricao:'Conecte seu Android ao computador para compartilhar notificações, mensagens, arquivos e muito mais. Open source, local e criptografado.',url:'https://github.com/thtbee/nectarlink'},
+    ];
+    let categoriaAtiva='Todos';
+    const grid=document.querySelector('#grid'), search=document.querySelector('#search'), count=document.querySelector('#count');
+    function render(){const termo=search.value.trim().toLowerCase();const lista= repositorios.filter(r=>(categoriaAtiva==='Todos'||r.categoria===categoriaAtiva)&&(`${r.nome} ${r.autor} ${r.descricao} ${r.linguagem}`.toLowerCase().includes(termo)));count.textContent=`${lista.length} ${lista.length===1?'repositório':'repositórios'}`;grid.innerHTML=lista.map(r=>`<a class="card" href="${r.url}" target="_blank" rel="noreferrer"><div class="card-top"><span class="badge">${r.categoria}</span><span class="arrow">↗</span></div><div class="repo">${r.autor}</div><h3>${r.nome}</h3><p>${r.descricao}</p><div class="card-bottom"><span class="language"><i class="dot"></i>${r.linguagem}</span><span>VER REPO</span></div></a>`).join('')||'<div class="empty">Nenhum garimpo encontrado. Tente outra busca.</div>'}
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelector('.filter.active').classList.remove('active');btn.classList.add('active');categoriaAtiva=btn.dataset.filter;render()}));search.addEventListener('input',render);render();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
